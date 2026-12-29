@@ -33,7 +33,8 @@ export default defineConfig({
     // baseURL: 'http://localhost:3000',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-    trace: "on-first-retry",
+    trace: "on",
+    screenshot: "on",
     headless: false,
     actionTimeout: 10 * 1000,
     navigationTimeout: 30 * 1000,
